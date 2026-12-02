@@ -1,4 +1,15 @@
 # New User Onboarding - Microsoft 365 & IT Infrastructure
+This project demonstrates the complete IT administrative workflow for onboarding a new employee in Microsoft 365, covering user account creation, licensing, group membership configuration, and secure authentication setup.
+
+<h2>Environments and Technologies Used</h2>
+
+- Microsoft 365 (Virtual Machines/Compute)
+- Microsoft Entra
+
+<h2>Operating Systems Used </h2>
+
+- Windows 11</b> (21H2)
+
 
 ## 1. Account Provisioning & Directory Setup
 
@@ -17,7 +28,7 @@
 <img width="923" height="547" alt="Screenshot 2026-12-02 085129" src="https://github.com/user-attachments/assets/149c8d21-a2fb-4f04-8249-13727aba00b6" />
 <img width="923" height="547" alt="Screenshot 2026-12-02 092401" src="https://github.com/user-attachments/assets/6a152a33-3a4c-4525-9b42-62655e7d6d24" />
 
-### Step 3: Add the User to the Appropriate Group
+### Add the User to the Appropriate Group
 - In the Microsoft 365 Admin Center, go to *Teams & groups* > *Active teams & groups*
 - Select the appropriate group for the employee, such as "Hr" in this example 
 - Open the group membership settings and add the new user
@@ -27,7 +38,7 @@
 <img width="923" height="539" alt="Screenshot 2026-12-02 093415" src="https://github.com/user-attachments/assets/3abeb234-7d35-46a9-81ed-273470d6ec9b" />
 
 
-### Step 4: Configure Authentication Settings
+### Configure Authentication Settings
 - In the Microsoft Entra admin center, open the new user account
 - Navigate to *Authentication methods*
 - Review the user’s current authentication status and confirm setup
