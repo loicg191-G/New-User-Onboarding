@@ -3,7 +3,7 @@ This project demonstrates the complete IT administrative workflow for onboarding
 
 <h2>Environments and Technologies Used</h2>
 
-- Microsoft 365 (Virtual Machines/Compute)
+- Microsoft 365
 - Microsoft Entra
 
 <h2>Operating Systems Used </h2>
