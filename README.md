@@ -47,3 +47,9 @@ This project demonstrates the complete IT administrative workflow for onboarding
 <img width="922" height="556" alt="Screenshot 2026-12-02 094020" src="https://github.com/user-attachments/assets/1b6cf942-aea8-45a9-8dfc-ce2c4204c5ec" />
 <img width="926" height="548" alt="Screenshot 2026-12-02 094612" src="https://github.com/user-attachments/assets/2cf6f8fa-4c55-4588-af5c-9ce522fefa5e" />
 
+## Expected Outcome
+At the end of this onboarding process:
+- The new employee account is successfully created in Entra ID
+- A valid Microsoft 365 license is assigned with access to core apps
+- Departmental group membership is configured
+- The user is prepared to complete secure sign-in and authentication setup
