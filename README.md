@@ -11,7 +11,7 @@ This project demonstrates the complete IT administrative workflow for onboarding
 - Windows 11</b> (21H2)
 
 
-## 1. Account Provisioning & Directory Setup
+## Account Provisioning & Directory Setup
 
 * **Identity Management:** Create the user account in Microsoft 365 admin center (Azure AD) following the standard naming convention (`john.jones@Bline210.onmicrosoft.com`).
   - Open Microsoft 365 Admin Center
